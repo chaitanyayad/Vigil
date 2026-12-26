@@ -45,6 +45,36 @@ cd orchestrator && uv sync                    # local venv for the demo scripts
 
 Watch the CPU spike fire `cpu-high` in the dashboard, then auto-resolve when it clears.
 
+## Screenshots
+
+**Fleet overview:** four hosts with live CPU sparklines; `loadgen-000` is in a CPU spike with an active alert.
+
+![Fleet overview](docs/screenshots/2-fleet.png)
+
+**Host detail:** six metric charts (CPU, memory, disk, network, load) with a 1h / 6h / 24h / 7d range picker.
+
+![Host detail](docs/screenshots/3-observer.png)
+
+**Alerts:** the firing `cpu-high` alert expanded to its hash-chained event timeline, AI triage panel and ledger integrity check.
+
+![Alerts](docs/screenshots/4-alerts.png)
+
+**Rules:** threshold rules with enable toggles and edit/delete controls.
+
+![Rules](docs/screenshots/5-rules.png)
+
+**Incident ledger:** anchored batches with Merkle roots and the on-chain transaction that committed each one.
+
+![Ledger](docs/screenshots/6-ledger.png)
+
+**ML vs rules:** IsolationForest against static thresholds on the synthetic incident set, plus the trained model.
+
+![ML vs rules](docs/screenshots/7-ml.png)
+
+**Login:**
+
+![Login](docs/screenshots/1-login.png)
+
 ## The tamper demo
 
 The point of the ledger: **an edited incident history is detectable.**
